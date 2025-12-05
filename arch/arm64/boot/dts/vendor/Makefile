@@ -29,11 +29,6 @@ subdir-y += 20135
 subdir-y += 20161
 # Reno6 Pro (CPH2247)
 subdir-y += 20351
-# SM7250
-# Nord
-subdir-y += 20801
-# Nord CE
-subdir-y += 20813
 # GT Master Explorer
 subdir-y += 21615
 # GT Neo2
