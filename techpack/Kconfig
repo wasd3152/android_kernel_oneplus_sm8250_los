@@ -10,10 +10,15 @@ config TECHPACK_CAMERA_ONEPLUS
       OnePlus camera for 8 series
 
 config TECHPACK_CAMERA_OPPO
-    bool "OPPO camera for Oppo/Realme"
+    bool "OPPO camera for OPPO"
     help
-      OPP0 camera for find x3/gt neo2 etc
-      
+      OPP0 camera for OPPO SM8250 devices.
+
+config TECHPACK_CAMERA_REALME
+    bool "OPLUS camera for realme"
+    help
+      OPLUS camera for realme SM8250 devices.
+
 endmenu
 
 endmenu

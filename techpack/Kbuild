@@ -6,6 +6,8 @@ ifeq ($(CONFIG_TECHPACK_CAMERA_ONEPLUS),y)
 	techpack-dirs += $(srctree)/techpack/camera-oneplus
 else ifeq ($(CONFIG_TECHPACK_CAMERA_OPPO),y)
 	techpack-dirs += $(srctree)/techpack/camera-oppo
+else ifeq ($(CONFIG_TECHPACK_CAMERA_REALME),y)
+	techpack-dirs += $(srctree)/techpack/camera-realme
 endif
 obj-${TECHPACK} += stub/ $(addsuffix /,$(subst $(srctree)/techpack/,,$(techpack-dirs)))
 
@@ -13,6 +15,8 @@ techpack-header-dirs := $(shell find $(srctree)/techpack -maxdepth 1 -mindepth 1
 ifeq ($(CONFIG_TECHPACK_CAMERA_ONEPLUS),y)
 	techpack-header-dirs += $(srctree)/techpack/camera-oneplus
 else ifeq ($(CONFIG_TECHPACK_CAMERA_OPPO),y)
-	techpack-header-dirs += $(srctree)/techpack/camera-oppo   
+	techpack-header-dirs += $(srctree)/techpack/camera-oppo
+else ifeq ($(CONFIG_TECHPACK_CAMERA_REALME),y)
+	techpack-header-dirs += $(srctree)/techpack/camera-realme
 endif
 header-${TECHPACK} += $(addsuffix /include/uapi/,$(subst $(srctree)/techpack/,,$(techpack-header-dirs)))
