@@ -23,9 +23,23 @@ subdir-y += 20809
 subdir-y += 20828
 # Find X3
 subdir-y += 20061
+# Reno5 Pro+
+subdir-y += 20135
+# Reno6 Pro+
+subdir-y += 20161
+# Reno6 Pro (CPH2247)
+subdir-y += 20351
 # SM7250
 # Nord
 subdir-y += 20801
 # Nord CE
 subdir-y += 20813
+# GT Master Explorer
+subdir-y += 21615
+# GT Neo2
+subdir-y += 21619
+# Q5 Pro
+subdir-y += 21623
+# GT Neo3T
+subdir-y += 21733
 #endif
